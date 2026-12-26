@@ -41,11 +41,11 @@
   ]
 }
 </script>
-<!-- Favicon: a spadefoot eye (gold iris, vertical pupil) -->
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Favicon: a spadefoot toad under a constellation -->
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#05081a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,7 +85,8 @@ h1,h2,h3{font-family:var(--display);line-height:1.05;text-wrap:balance;margin:0}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
-nav .brand{font-family:var(--display);font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav .brand{font-family:var(--display);font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+nav .brand img{width:32px;height:32px;border-radius:7px;flex:none}
 nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
 nav ul::-webkit-scrollbar{display:none}
 nav ul a{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-decoration:none;white-space:nowrap}
@@ -422,7 +423,7 @@ footer .fine{flex-basis:100%;font-family:var(--mono);font-size:.7rem;color:var(-
 
 <nav aria-label="Sections">
   <div class="wrap">
-    <a class="brand" href="#top">J. L. B. Kotzen</a>
+    <a class="brand" href="#top"><img src="media/toad-symbol.svg" alt="" width="32" height="32">J. L. B. Kotzen</a>
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#work">Work</a></li>
